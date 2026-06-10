@@ -1,0 +1,80 @@
+.pageblock.pageblock--cta {
+    position: relative;
+    z-index: 1;
+    background-image: url( '../images/bg_hexagon-corner-dark-gray_1800x1200_02.png' );
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    
+    &.bg-color-white {
+        background-color: none;
+    }
+    
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        z-index: 5;
+        background: linear-gradient(45deg, #00243C 0%, rgba(12, 52, 73, 0.9) 100%);
+    }
+    
+    &.blue {
+        &::after {
+            background: linear-gradient(45deg, #00243C 0%, rgba(12, 52, 73, 0.9) 100%);
+        }
+    }
+    
+    &.purple {
+        &::after {
+            background: linear-gradient(45deg, #312040 0%, rgba(#523061, 0.9) 100%);
+        }
+    }
+    
+    .pageblock-inner {
+        position: relative;
+        z-index: 10;
+    }
+    
+    .cta {
+        @extend .col-12;
+        @extend .col-md-10;
+        @extend .offset-md-1;
+        @extend .col-lg-8;
+        @extend .offset-lg-2;
+        @extend .col-xl-6;
+        @extend .offset-xl-3;
+        
+        &--content {
+            text-align: center;
+            
+            > *:not(a) {
+                color: $white;
+            }
+    
+            .btn-primary {
+                background-color: $white;
+                color: $dark-purple;
+                border: 2px solid transparent;
+        
+                &:hover {
+                    background-color: $dark-purple;
+                    color: $white;
+                }
+            }
+    
+            .btn-secondary {
+                background-color: transparent;
+                color: $white;
+                border: 2px solid $white;
+        
+                &:hover {
+                    background-color: white;
+                    color: $dark-purple;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,40 @@
+.secondary-nav {
+    background: #eee;
+    
+    .sub-menu {
+        
+        ul {
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        li {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            
+            + li {
+                
+                &:before {
+                    display: inline-block;
+                    content: '|';
+                    margin: 0 10px;
+                    color: #999;
+                }
+            }
+            a {
+                display: inline-block;
+                padding: 10px 0;
+                
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+            &.current-menu-item a,
+            &.current-menu-ancestor a {
+                text-decoration: underline;
+            }
+        }
+    }
+}

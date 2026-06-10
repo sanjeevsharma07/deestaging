@@ -1,0 +1,19 @@
+#home-content {
+
+}
+
+#featured-home-products {
+    border-bottom: 1px solid #d9dcdd;
+    padding: 50px 0;
+    
+    h3 {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .product {
+        
+        @include media-breakpoint-up(md) {
+            margin-bottom: 0;
+        }
+    }
+}

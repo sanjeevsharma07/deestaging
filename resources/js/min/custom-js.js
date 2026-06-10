@@ -1,0 +1,1 @@
+setTimeout(function(){console.log(document.getElementsByClassName("flex-control-nav"))},5e3);

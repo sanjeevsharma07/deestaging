@@ -1,0 +1,101 @@
+// Text Styles //
+.pageblock-column.text {
+    p:last-of-type {
+        margin-bottom: 25px;
+    }
+}
+
+// One Column Text
+.pageblock--text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-sm-10;
+        @extend .offset-sm-1;
+        @extend .col-md-8;
+        @extend .offset-md-2;
+        text-align: left;
+    }
+}
+
+// Two Column Text
+.pageblock--text-text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-sm-6;
+        @extend .col-md-5;
+        
+        &:nth-child(2) {
+            @extend .offset-md-1;
+        }
+    }
+}
+
+// Three Column Text
+.pageblock--text-text-text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-sm-4;
+    }
+}
+
+
+// Text Image
+.pageblock--text-image,
+.pageblock--image-text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-md-6;
+        @extend .col-xl-5;
+        
+        &:nth-child(2) {
+            @extend .offset-xl-1;
+        }
+    }
+}
+
+// Text Full Width Image
+.pageblock--text-full_width_image,
+.pageblock--full_width_image-text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-md-6;
+        @extend .col-xl-5;
+        
+        padding-top: 4.333%;
+        padding-bottom: 8.333%;
+        
+        &:nth-child(2) {
+            @extend .offset-md-6;
+            @extend .offset-xl-7;
+        }
+    
+        @include media-breakpoint-up(md) {
+            padding-top: 8.3333%;
+        }
+    
+        @include media-breakpoint-down(sm) {
+            margin-bottom: 0;
+        }
+    }
+}
+
+
+// Text Icon Repeater
+.pageblock--text-icon_repeater,
+.pageblock--icon-repeater_text {
+    .pageblock-column.text {
+        @extend .col-12;
+        @extend .col-sm-6;
+        @extend .col-lg-5;
+        
+        + .pageblock-column.icon_repeater {
+            @extend .ml-lg-auto;
+        }
+    }
+    
+    .pageblock-column.icon_repeater {
+        +  .pageblock-column.text {
+            @extend .mr-lg-auto;
+        }
+    }
+}

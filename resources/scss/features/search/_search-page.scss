@@ -1,0 +1,31 @@
+.results-container {
+    margin-bottom: 50px;
+    
+    .results-header {
+        @extend .col-12;
+        @extend .text-center;
+        margin-bottom: 30px;
+        
+        h3 {
+            @extend .m-1;
+        }
+        a {
+            @extend %appendSingleArrow;
+        }
+    }
+    .result {
+        @extend .col-12;
+        margin-bottom: 30px;
+    }
+    .post-type {
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+}
+
+.pagination.search-pagination {
+    border: none;
+    border-radius: 0;
+    justify-content: center;
+}

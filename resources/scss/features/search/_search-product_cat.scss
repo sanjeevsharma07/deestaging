@@ -1,0 +1,14 @@
+.product_cat-wrapper {
+    @extend .col-12;
+    
+    .product-category {
+        @extend .mr-0;
+        
+        &:nth-last-child(-n+4) {
+            @extend .mb-0;
+        }
+        .count {
+            @extend .d-none;
+        }
+    }
+}

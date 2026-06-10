@@ -1,0 +1,52 @@
+// Gallery Styles //
+.pageblock-column.gallery {
+
+    img {
+        width: 100%;
+    }
+
+    .carousel-control {
+
+        &-prev,
+        &-next {
+            transition: padding 0.3s, color 0.3s, opacity 0.3s;
+            opacity: 0.5;
+
+            .fa,
+            .fas,
+            i {
+                font-size: 40px;
+                line-height: 40px;
+            }
+
+            &:hover {
+                opacity: 1;
+            }
+        }
+
+        &-prev:hover {
+            padding-right: 30px;
+        }
+
+        &-next:hover {
+            padding-left: 30px;
+        }
+    }
+
+    .carousel-indicators {
+        li {
+            margin: 0 8px;
+            width: 16px;
+            height: 16px;
+
+            &:not(.active) {
+                cursor: pointer;
+            }
+
+            &.active {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+}

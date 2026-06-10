@@ -1,0 +1,113 @@
+// Hamburger menu
+@keyframes mobile-top-bar-x {
+    0% {
+        margin-bottom: 10px;
+        transform: rotate(0);
+    }
+    70% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(0);
+    }
+    100% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(-45deg);
+    }
+}
+@keyframes mobile-middle-bar-x {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+@keyframes mobile-bottom-bar-x {
+    0% {
+        margin-bottom: 10px;
+        transform: rotate(0);
+    }
+    70% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(0);
+    }
+    100% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(45deg);
+    }
+}
+//Closing menu bar
+@keyframes mobile-top-bar {
+    0% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(-45deg);
+    }
+    30% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(0);
+    }
+    100% {
+        margin-bottom: 10px;
+        transform: rotate(0);
+    }
+}
+@keyframes mobile-middle-bar {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes mobile-bottom-bar {
+    0% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(45deg);
+    }
+    30% {
+        position: absolute;
+        top: 10px;
+        transform: rotate(0);
+    }
+    100% {
+        margin-bottom: 10px;
+        transform: rotate(0);
+    }
+}
+
+
+@keyframes menu-image-blur {
+    0% {
+        opacity: 0;
+        height: 0;
+    }
+    1% {
+        height: 100vh;
+    }
+    100% {
+        opacity: 1;
+        height: 100vh;
+    }
+}
+
+@keyframes menu-image-visine {
+    0% {
+        opacity: 1;
+        height: 100vh;
+    }
+    99% {
+        opacity: 0;
+        height: 100vh;
+    }
+
+    100% {
+        opacity: 0;
+        height: 0;
+    }
+}

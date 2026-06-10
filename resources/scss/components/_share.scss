@@ -1,0 +1,47 @@
+// Share
+.share-wrapper {
+    border-top: 1px solid $light-purple;
+    border-bottom: 1px solid $light-purple;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    .share-title {
+        display: inline-block;
+        vertical-align: middle;
+
+        h3 {
+            font-size: 16px;
+            line-height: 24px;
+            margin-bottom: 0;
+            color: $dark-gray;
+        }
+    }
+    .addthis-toolbox {
+        display: inline-block;
+        vertical-align: middle;
+
+        .custom-images {
+
+            a {
+                background: transparent;
+                display: inline-block;
+                font-size: 24px;
+                line-height: 24px;
+                margin: 0 5px;
+                vertical-align: middle;
+
+                i {
+                    color: $dark-gray;
+                }
+                
+                &:hover {
+                    i {
+                        color: $primary-link-color;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,45 @@
+.woocommerce {
+    .woocommerce-error,
+    .woocommerce-info,
+    .woocommerce-message {
+        margin: 0 0 2em;
+        position: relative;
+        background-color: #f7f6f7;
+        font-size: 14px;
+        color: $dark-gray;
+        border-top: 3px solid $dark-purple;
+        list-style: none outside;
+        width: auto;
+        word-wrap: break-word;
+        
+        &::before {
+            top: 0.85em;
+            color: $dark-purple;
+        }
+    }
+    
+    .woocommerce-message {
+        @include media-breakpoint-down(xs) {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        &--text {
+            @include media-breakpoint-down(xs) {
+                order: 1;
+            }
+            @include media-breakpoint-up(sm) {
+                padding-right: 20px;
+                width: calc( 100% - 180px );
+            }
+        }
+        
+        a.button.wc-forward {
+            @include media-breakpoint-down(xs) {
+                float: none;
+                margin-top: 10px;
+                order: 2;
+            }
+        }
+    }
+}

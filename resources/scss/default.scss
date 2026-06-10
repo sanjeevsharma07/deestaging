@@ -1,0 +1,446 @@
+$fa-font-path: 'webfonts';
+@import "vars";
+@import "fontawesome-pro/fontawesome";
+@import "fontawesome-pro/brands";
+@import "fontawesome-pro/duotone";
+@import "fontawesome-pro/light";
+@import "fontawesome-pro/regular";
+@import "fontawesome-pro/solid";
+@import "fontawesome-pro/v4-shims";
+
+
+// Bootstrap.
+@import "../bootstrap/scss/functions";
+@import "../bootstrap/scss/variables";
+@import "../bootstrap/scss/mixins";
+@import "../bootstrap/scss/root";
+@import "../bootstrap/scss/grid";
+@import "../bootstrap/scss/utilities";
+
+
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+    @include webfont();
+    font-size: 15px;
+    color: $body-text-color;
+    line-height: 1.78;
+    letter-spacing: .25px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 16px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 18px;
+    }
+}
+
+body {
+    background: $white;
+    position: relative;
+}
+
+/*------------------------------*\
+        Global
+\*------------------------------*/
+
+h1,
+.editor-post-title__input {
+    @include webfont(300);
+    font-size: 30px;
+    line-height: 1.1;
+    color: $heading-color;
+    margin: 0 0 25px;
+    padding: 0;
+    letter-spacing: 1px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 48px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 60px;
+    }
+    
+    &.product_title {
+        font-size: 24px;
+        letter-spacing: 0.6px;
+        margin-bottom: 10px;
+    
+        @include media-breakpoint-up(md) {
+            font-size: 36px;
+        }
+    }
+}
+
+h2 {
+    @include webfont(300);
+    font-size: 26px;
+    line-height: 1.22;
+    color: $heading-color;
+    margin: 0 0 25px;
+    padding: 0;
+    letter-spacing: 1px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 32px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 36px;
+    }
+}
+
+h3 {
+    @include webfont(300);
+    font-size: 22px;
+    line-height: 1.28;
+    color: $heading-color;
+    margin: 0 0 25px;
+    padding: 0;
+    letter-spacing: .25px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 25px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 28px;
+    }
+    
+    &.section-title-default {
+        font-weight: $font-weight-bold;
+        font-size: 12px;
+        letter-spacing: 1.5px;
+        line-height: 1;
+        text-transform: uppercase;
+        padding-bottom: 10px;
+        border-bottom: $light-purple solid 3px;
+        margin: 50px 0 20px;
+        display: block;
+        position: relative;
+    }
+    
+    &.section-title {
+        font-weight: $font-weight-medium;
+        font-size: 16px;
+        letter-spacing: 3px;
+        line-height: 1.5;
+        text-transform: uppercase;
+        padding: 15px 25px 12px 0;
+        border-top: $light-purple solid 1px;
+        margin: 50px 0 0;
+        display: block;
+        position: relative;
+        transition: all .3s ease;
+        
+        ~ .section-title {
+            margin-top: 0;
+        }
+        
+        &::after {
+            content: '\2014';
+            display: block;
+            position: absolute;
+            right: 0;
+            top: 12px;
+            font-size: 20px;
+            font-weight: normal;
+        }
+    
+        &.closed {
+            &::after {
+                content: '+';
+                display: block;
+                position: absolute;
+                right: 0;
+                font-size: 25px;
+                font-weight: normal;
+                top: 6px;
+            }
+        }
+    }
+}
+
+h4 {
+    @include webfont(300);
+    font-size: 19px;
+    line-height: 1.36;
+    color: $heading-color;
+    margin: 0 0 15px;
+    padding: 0;
+    letter-spacing: .25px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 20px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 22px;
+    }
+}
+
+// H4 Replacement.
+.intro-text {
+    @include webfont();
+    font-size: 19px;
+    line-height: 1.75;
+    color: $dark-gray;
+    margin: 0 0 25px;
+    padding: 0;
+    letter-spacing: .25px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 22px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 24px;
+    }
+}
+
+h5 {
+    @include webfont(300);
+    font-size: 14px;
+    line-height: 1.33;
+    color: $heading-color;
+    margin: 0 0 25px;
+    padding: 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 16px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 18px;
+    }
+}
+
+h6 {
+    @include webfont(300);
+    font-size: 15px;
+    line-height: 1.5;
+    color: $heading-color;
+    margin: 0 0 10px;
+    padding: 0;
+    letter-spacing: .25px;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 16px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 18px;
+    }
+}
+
+a {
+    color: $primary-link-color;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        color: $alt-link-color;
+        text-decoration: underline;
+    }
+    
+    img {
+        border: none;
+    }
+}
+
+i {
+    font-weight: 900;
+}
+
+img {
+    vertical-align: top;
+}
+
+hr {
+    background: rgba(0,0,0,0.1);
+    border: none;
+    width: 100%;
+    height: 1px;
+    overflow: hidden;
+    margin: 25px 0 30px;
+    padding: 0;
+}
+
+p {
+    margin: 0 0 25px;
+    
+    &:last-of-type {
+        margin-bottom: 0;
+    }
+}
+
+blockquote {
+    border: none;
+    position: relative;
+    @include webfont();
+    font-size: 18px;
+    color: $blockquote;
+    line-height: 1.75;
+    margin: 25px 0;
+    
+    @include media-breakpoint-up(md) {
+        font-size: 22px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 24px;
+    }
+}
+
+p.pre-title {
+    @include webfont();
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 0 0 30px;
+    color: $body-text-color;
+    line-height: 1;
+    position: relative;
+    padding-left: 30px;
+    
+    &::before {
+        content: '';
+        width: 16px;
+        height: 2px;
+        background-color: $purple;
+        display: block;
+        left: 0;
+        top: 3px;
+        position: absolute;
+    }
+    
+    @include media-breakpoint-up(md) {
+        font-size: 11px;
+    }
+    
+    @include media-breakpoint-up(lg) {
+        font-size: 12px;
+    }
+}
+
+.main-content ul,
+.main-content ol {
+    margin: 15px 0 20px 25px;
+    padding: 0;
+    
+    li {
+        margin: 0 0 10px;
+        padding: 0;
+    }
+}
+
+.main-content ul {
+    
+    li {
+        list-style: disc inside none;
+    }
+}
+
+ul.checklist {
+    padding-left: 0;
+    list-style: none;
+    
+    li {
+        padding-left: 30px;
+        position: relative;
+        list-style: none;
+        
+        &::before {
+            content: '\f00c';
+            font-family: $fa_regular;
+            color: $dark-purple;
+            position: absolute;
+            left: 0;
+            top: -1px;
+            font-weight: bold;
+        }
+    }
+}
+
+strong {
+    font-weight: $font-weight-bold;
+}
+
+// Buttons.
+a.button,
+a.button.btn-primary,
+input[type="submit"].button,
+input[type="image"].button,
+button:not(.reset):not(.navbar-toggler) {
+    @extend %button;
+    @extend .btn-primary;
+    
+    &:focus,
+    &:active{
+        outline: none !important;
+        border: none !important;
+    }
+    
+    &:hover {
+        color: #fff;
+    }
+    
+    .woocommerce & {
+        @extend %button;
+        @extend .btn-primary;
+    
+        &:focus,
+        &:active{
+            outline: none !important;
+            border: none !important;
+        }
+    
+        &:hover {
+            color: #fff;
+        }
+    }
+}
+
+.woocommerce a.button,
+.woocommerce a.button.btn-primary,
+.woocommerce a.button.alt {
+    @extend %button;
+    @extend .btn-primary;
+    
+    &:focus,
+    &:active {
+        outline: none !important;
+        border: none !important;
+    }
+    
+    &:hover {
+        color: #fff !important;
+        background: $primary-btn-hover !important;
+        text-decoration: none;
+    }
+}
+
+#menu-blur {
+    position: absolute;
+    top: 0;
+    height: 0;
+    width: 100%;
+    background: rgba(166,137,158,0.65);
+    z-index: 99;
+
+    &.blur {
+        animation: .3s forwards .3s menu-image-blur;
+    }
+
+    &.visine {
+        animation: .75s forwards menu-image-visine;
+    }
+}

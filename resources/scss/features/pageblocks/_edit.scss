@@ -1,0 +1,29 @@
+.pageblock-edit-link {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    z-index: 100;
+
+    @include media-breakpoint-up(sm) {
+        top: 20px;
+        left: 20px;
+    }
+
+    a {
+        display: inline-block;
+        text-decoration: none;
+
+        span {
+            transition: all 0.3s;
+            opacity: 0;
+        }
+
+        &:hover {
+            text-decoration: none;
+
+            span {
+                opacity: 1;
+            }
+        }
+    }
+}

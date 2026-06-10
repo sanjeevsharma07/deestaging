@@ -1,0 +1,69 @@
+/* TRIBE EVENTS */
+#tribe-events-pg-template,
+.events-list .tribe-events-loop,
+.single-tribe_organizer .tribe-events-loop,
+.single-tribe_venue .tribe-events-loop,
+.tribe-events-day .tribe-events-loop {
+    max-width: none;
+}
+.tribe-mini-calendar {
+    text-align: center;
+    width: 100%;
+    
+    thead.tribe-mini-calendar-nav {
+        
+        td {
+            background: $alt-link-color;
+            background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.05)), $alt-link-color;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36);
+            border: 1px solid $alt-link-color;
+            color: $white;
+        }
+    }
+    .tribe-mini-calendar-day-link {
+        color: $alt-link-color;
+    }
+    .tribe-events-present {
+        background-color: #333 !important;
+    }
+}
+.tribe-mini-calendar-event {
+    
+    .list-daynumber {
+        background: #333;
+    }
+    .list-date {
+        background: #333 !important;
+    }
+}
+#tribe-events {
+    
+    /* SINGLE VENUE */
+    .tribe-events-venue {
+        
+        .tribe-events-venue-meta {
+            padding: 0;
+        }
+        .tribe-events-map-wrap {
+            float: none;
+            width: 100%;
+            margin: 0 0 20px 0;
+            padding: 0;
+        }
+    }
+    
+    /* SIDEBAR CALENDAR */
+    .tribe_mini_calendar_widget {
+        h3 {
+            margin-top: 5px;
+        }
+    }
+}
+.single-tribe_events .tribe-events-venue-map {
+    border: none;
+    border-radius: 0;
+    float: none;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}

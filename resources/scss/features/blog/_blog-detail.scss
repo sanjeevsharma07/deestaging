@@ -1,0 +1,29 @@
+// Blog Detail
+.back {
+    margin-bottom: 30px;
+    a {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+    }
+}
+
+.single-post {
+    #interior {
+        .layout {
+            .main-content {
+                @extend .col-12;
+                @extend .col-md-10;
+                @extend .offset-md-1;
+                @extend .col-lg-8;
+                @extend .offset-lg-2;
+            }
+        }
+    }
+    
+    .post {
+        .featured-img {
+            margin: 30px 0;
+        }
+    }
+}

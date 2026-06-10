@@ -1,0 +1,68 @@
+.header-image {
+    
+    img {
+        width: 100%;
+        @extend .img-fluid;
+    }
+}
+
+.interior-content {
+    @extend .row;
+    height: auto;
+    padding-top: 55px;
+    padding-bottom: 55px;
+
+    &.layout {
+        
+        #right {
+            @extend .col-12;
+        }
+        
+        #content {
+            @extend .col-12;
+        }
+        
+    }
+
+    &.layout--left {
+        
+        #content {
+            @extend .col-12;
+            @extend .col-md-10;
+        }
+        
+    }
+    
+    &.layout--right {
+        
+        #right {
+            @extend .col-12;
+        }
+        
+        #content {
+            @extend .col-sm-8;
+        }
+        
+        #sidebar {
+            @extend .col-sm-4;
+        }
+        
+    }
+
+    &.layout--left-right {
+        
+        #right {
+            @extend .col-12;
+            @extend .col-md-10;
+        }
+        
+        #content {
+            @extend .col-sm-8;
+        }
+        
+        #sidebar {
+            @extend .col-sm-4;
+        }
+        
+    }
+}

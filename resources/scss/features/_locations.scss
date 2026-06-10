@@ -1,0 +1,312 @@
+// Locations
+.locations-wrapper {
+    width: 100%;
+}
+#locations-filter {
+    @extend .col-12;
+}
+#locations-map {
+    @extend .col-md-8;
+    @extend .order-2;
+    @extend .d-none;
+    @extend .d-md-block;
+    padding-left: 0;
+}
+#locations-list {
+    @extend .col-md-4;
+    @extend .order-1;
+    padding: 0;
+}
+.locator-wrapper {
+    background: #f5f5f5;
+    padding-top: 40px;
+    padding-bottom: 120px;
+}
+#locations.row {
+    margin: 0;
+}
+#locations-map,
+#locations-list,
+.list--wrapper {
+    
+    @include media-breakpoint-up(md) {
+        height: 500px;
+    }
+    &.single {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+        left: 0;
+    }
+}
+
+// ----------------------------------------- //
+//  LOCATIONS LISTING MAP
+// ----------------------------------------- //
+
+#locations-map {
+    float: left;
+    width: 66.66667%;
+    left: 33.33333%;
+    position: relative;
+    min-height: 1px;
+    padding-left: 0;
+    padding-right: 15px;
+    
+    img {
+        max-width: none;
+        min-width: 0;
+        width: inherit;
+    }
+}
+.hidden-xs,
+#locations-map {
+
+    @include media-breakpoint-down(xs) {
+        display: none !important;
+    }
+}
+
+// ----------------------------------------- //
+//  LOCATIONS LISTING LIST
+// ----------------------------------------- //
+
+#locations-list {
+    background: #ddd9d3;
+    float: left;
+    width: 33.33333%;
+    position: relative;
+    min-height: 1px;
+    right: 66.66667%;
+    padding: 0;
+    
+    @include media-breakpoint-down(sm) {
+        clear: both;
+        width: 100%;
+        right: auto;
+    }
+    .desktop-only {
+        @extend .d-none;
+        @extend .d-sm-block;
+    }
+    .meta-label.desktop-only {
+        display: inline-block;
+    }
+    .meta-label {
+        margin-right: 8px;
+    }
+    .meta-label + .desktop-only {
+        
+        @include media-breakpoint-up(md) {
+            display: inline-block;
+        }
+    }
+    .mobile-only {
+        display: block;
+        text-align: center;
+        
+        @include media-breakpoint-up(md) {
+            display: none;
+        }
+    }
+}
+
+// ----------------------------------------- //
+//  FILTER STYLES
+// ----------------------------------------- //
+
+.list--wrapper {
+    overflow-y: scroll;
+    
+    @include media-breakpoint-down(xs) {
+        height: auto;
+        overflow-y: visible;
+    }
+}
+
+// ----------------------------------------- //
+//  FILTER STYLES
+// ----------------------------------------- //
+
+.list--row {
+    padding: 15px;
+    font-size: 14px;
+    line-height: 21px;
+    
+    &:nth-child(odd) {
+        background: #e4e1de;
+    }
+    &.bubble {
+        line-height: 21px;
+        background: none;
+        
+        .mobile-only {
+            @extend .d-none;
+            @extend .d-sm-block;
+        }
+    }
+}
+
+// ----------------------------------------- //
+//  LIST ICON STYLES
+// ----------------------------------------- //
+
+.list--row--icon {
+    @extend .d-none;
+    @extend .d-sm-block;
+    float: left;
+    cursor: pointer;
+    
+    img {
+        margin-left: 2px;
+        width: 24px;
+        height: auto;
+        
+        @include media-breakpoint-up(lg) {
+            width: 44px;
+        }
+    }
+}
+
+// ----------------------------------------- //
+//  FILTER STYLES
+// ----------------------------------------- //
+
+.list--row {
+    
+    &.bubble {
+        padding: 0;
+        border-bottom: none;
+        font-size: 12px;
+        
+        .list--row--taxonomy {
+        }
+    }
+    &:not(.bubble) {
+        .list--row--address,
+        .list--row--taxonomy,
+        .list--row--meta {
+            color: #646464;
+            font-size: 13px;
+            line-height: 18px;
+            
+            @include media-breakpoint-up(md) {
+                padding-left: 42px;
+            }
+            
+            @include media-breakpoint-up(lg) {
+                padding-left: 62px;
+            }
+        }
+        .list--row--taxonomy {
+        }
+    }
+    &-single {
+        clear: both;
+        padding: 20px 0 0;
+    }
+}
+
+// ----------------------------------------- //
+//  LIST TARGET STYLES
+// ----------------------------------------- //
+
+.list--row--target {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 6px;
+    
+    // IF SINGLE VIEW, PREVENT FLOAT
+    &.list--row--icon {
+        float: none;
+    }
+    i {
+        font-size: 14px;
+    }
+}
+
+// ----------------------------------------- //
+//  TAXONOMY STYLES
+// ----------------------------------------- //
+
+.list--row--taxonomy {
+    font-style: italic;
+    margin-top: 8px;
+    
+    .delimiter {
+        font-weight: normal;
+        font-style: italic;
+        margin: 0 8px;
+    }
+}
+
+// ----------------------------------------- //
+//  FILTER STYLES
+// ----------------------------------------- //
+
+#locations-filter {
+    float: left;
+    width: 100%;
+    position: relative;
+    min-height: 1px;
+    padding-left: 15px;
+    padding-right: 15px;
+    
+    .filter--label {
+        font-size: 17px;
+        color: #222121;
+        float: left;
+        margin: 7px 15px 0 0;
+    }
+    .facetwp-facet {
+        float: left;
+    }
+    .facetwp-loading {
+        margin-top: 12px;
+    }
+    label {
+        display: block;
+    }
+    input[type=text],
+    select {
+        height: 50px;
+        border: 1px solid rgba(51, 51, 51, 0.3);
+        outline: none;
+    }
+}
+
+// ----------------------------------------- //
+//  LOCATION DETAIL
+// ----------------------------------------- //
+
+.widget.locations-single {
+    
+    .list--row--target {
+        display: none;
+    }
+    .desktop-only {
+        @extend .d-none;
+        @extend .d-sm-block;
+    }
+    .meta-label {
+        margin-right: 8px;
+    }
+    .meta-label.desktop-only {
+        
+        @include media-breakpoint-up(md) {
+            display: inline-block !important;
+        }
+    }
+    .meta-label + .desktop-only {
+        
+        @include media-breakpoint-up(md) {
+            display: inline-block !important;
+        }
+    }
+    .mobile-only {
+        @extend .d-block;
+        @extend .d-sm-none;
+        text-align: center;
+    }
+}

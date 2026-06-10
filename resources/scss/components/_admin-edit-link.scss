@@ -1,0 +1,20 @@
+.edit-link {
+     position: absolute;
+     top: 0;
+     left: 0;
+     display: inline-block;
+     margin-bottom: 20px;
+    
+     a {
+         display: block;
+         background: slategray;
+         padding: 5px 10px;
+         color: #fff;
+         text-decoration: none;
+         font-size: 14px;
+        
+         &:hover {
+             color: #fff;
+         }
+     }
+ }

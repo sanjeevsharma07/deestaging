@@ -1,0 +1,21 @@
+#wpseo_sitemap {
+    font-size: 12px;
+    display: flex;
+    flex-direction: row;
+    @extend .row;
+    
+    > div {
+        @extend .col-12;
+        @extend .col-lg-4;
+    }
+    
+    ul {
+        list-style: none;
+        margin: 0 0 30px;
+        padding: 0 15px;
+        
+        li {
+            list-style: none;
+        }
+    }
+}

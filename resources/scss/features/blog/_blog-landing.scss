@@ -1,0 +1,95 @@
+// Blog Landing
+.blog .posts-container {
+    margin-top: 30px;
+}
+
+.blog .main-content .entry {
+    @extend .col-lg-8;
+    @extend .offset-lg-2;
+    text-align: center;
+}
+
+.blog .post-excerpt-wrapper {
+    background-color: #fff;
+    box-shadow: 0 2px 7px 0 rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.blog .facetwp-template {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+    &.no-results {
+        justify-content: center;
+    }
+}
+
+.blog .post {
+    @extend .col-12;
+    @extend .col-md-6;
+    @extend .col-lg-4;
+    margin-bottom: 40px;
+    
+    .post-excerpt-wrapper {
+        box-shadow: 0 10px 50px -30px rgba(0,0,0,0.5);
+        transition: all .3s ease;;
+        
+        &:hover {
+            box-shadow: 0 10px 50px -20px rgba(0,0,0,0.7);
+        }
+    }
+    
+    .featured-img {
+        position: relative;
+        
+        a {
+            position: relative;
+            display: block;
+            @include button_overlay();
+        }
+        
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            
+    
+            @include media-breakpoint-up(lg) {
+                height: 300px;
+                object-fit: cover;
+            }
+        }
+    }
+    
+    .post-content {
+        margin-top: 20px;
+        padding: 20px;
+    
+        h3.post-title {
+            a {
+                @include webfont(300);
+                font-size: 22px;
+                line-height: 1.28;
+                color: $heading-color;
+                margin: 0 0 25px;
+                padding: 0;
+                letter-spacing: .25px;
+                text-decoration: none;
+                
+                &:hover {
+                    color: $dark-purple;
+                    text-decoration: none;
+                }
+    
+                @include media-breakpoint-up(md) {
+                    font-size: 25px;
+                }
+    
+                @include media-breakpoint-up(lg) {
+                    font-size: 28px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,65 @@
+// ------------------------------------- //
+//  Team Bio Listing
+// ------------------------------------- //
+
+.post--bio.bio {
+    border: none;
+    text-align: center;
+    margin: 40px 0 0;
+    
+    > a {
+        display: inline-block;
+    }
+}
+
+.bio--image {
+    border-radius: 50%;
+}
+
+.bio--desc {
+    padding: 20px 0 10px 0;
+}
+
+.bio--name {
+    @include webfont(700);
+    font-weight: normal;
+    font-size: 22px;
+    line-height: 1.18182;
+}
+
+.bio--position {
+    font-size: 13px;
+    font-style: italic;
+    font-weight: normal;
+    color: #585352;
+}
+
+
+// Team Bio Edit Link
+.bio {
+    
+    &:hover {
+        display: block;
+    }
+}
+
+// ------------------------------------- //
+//  Team Bio Sidebar
+// ------------------------------------- //
+.sidebar-bio {
+    text-align: center;
+}
+
+// Sidebar Social Media
+.bio-social {
+    text-align: center;
+    margin-top: 30px;
+    
+    a {
+        display: block;
+        
+        .fa {
+            padding-right: 10px;
+        }
+    }
+}

@@ -1,0 +1,76 @@
+section[class*="pageblock--card"] {
+    .pageblock-inner {
+        padding-bottom: 45px;
+    }
+}
+
+.pageblock-column.card {
+    border: none;
+    border-radius: 0;
+    background-color: transparent;
+    
+    .card--inner {
+        position: relative;
+        z-index: 1;
+        box-shadow: 0 10px 50px -30px rgba(0,0,0,0.5);
+        flex: 1 1 auto;
+        text-decoration: none;
+        padding-bottom: 25px;
+        transition: all .3s ease;
+        @include card_border();
+
+        &:hover {
+            text-decoration: none;
+            box-shadow: 0 10px 50px -20px rgba(0,0,0,0.7);
+            @include card_border_hover();
+            
+            h3 {
+                color: $dark-blue;
+            }
+            
+            p {
+                color: $dark-gray;
+            }
+        }
+        
+        &.no-link {
+            &:hover {
+                &::after {
+                    top: 20px;
+                    left: 20px;
+                    right: 20px;
+                    bottom: 20px;
+                }
+            }
+        }
+    }
+    
+    .card--image {
+    
+    }
+    
+    .card--content {
+        padding: 35px 45px;
+        text-align: center;
+        
+        > * {
+            text-decoration: none;
+            
+            &:hover {
+                text-decoration: none;
+    
+                h3 {
+                    color: $dark-blue;
+                }
+    
+                p {
+                    color: $dark-gray;
+                }
+            }
+        }
+        
+        > p {
+            color: $dark-gray;
+        }
+    }
+}

@@ -1,0 +1,437 @@
+.woocommerce .product .cart {
+    margin-top: 20px;
+}
+
+body.single-product {
+    #content {
+        .product {
+            
+            // Main image wrapper
+            .woocommerce-product-gallery {
+                @include media-breakpoint-up(md) {
+                    width: calc(48% - 20px) !important;
+                }
+                
+                @include media-breakpoint-up(lg) {
+                    margin: 0 20px;
+                    width: calc(50% - 40px);
+                }
+                
+                @include media-breakpoint-up(xl) {
+                    width: 33.3333% !important;
+                    margin: 0 !important;
+                    left: 8.333%;
+                }
+                
+                &::after {
+                    content: '';
+                    clear: both;
+                    display: block;
+                }
+                
+                .woocommerce-product-gallery__trigger {
+                    height: 50px;
+                    width: 50px;
+                    background-color: #FFFFFF;
+                    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+                    text-indent: initial;
+                    font-size: 25px;
+                    overflow: hidden;
+                    text-indent: -99em;
+                    
+                    img {
+                        display: none !important;
+                    }
+                    
+                    &::before {
+                        @include fontawesome();
+                        content: '\f00e';
+                        border: none;
+                        width: 50px;
+                        height: 50px;
+                        text-align: center;
+                        top: 3px;
+                        left: 1px;
+                        font-size: 25px;
+                        text-indent: 0;
+                    }
+                    
+                    &::after {
+                        display: none;
+                    }
+                }
+                
+                .flex-control-nav {
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    
+                    @include media-breakpoint-up(sm) {
+                        margin-top: 20px;
+                    }
+                    
+                    
+                    @include media-breakpoint-up(xl) {
+                        position: absolute;
+                        top: 0;
+                        left: -25.0513347022587%;
+                        width: calc(25% - 30px);
+                        padding-right: 10px;
+                        display: block;
+                        margin-top: 0;
+                        max-height: 600px;
+                        overflow-y: auto;
+                        
+                        // FIREFOX
+                        scrollbar-color: $purple white;
+                        scrollbar-width: thin;
+                        
+                        // CHROME/SAFARI
+                        &::-webkit-scrollbar {
+                            width: 10px;
+                        }
+
+                        &::-webkit-scrollbar-thumb {
+                            background-color: $purple;
+                        }
+                        
+                        &::-webkit-scrollbar-track {
+                        
+                        }
+                    }
+                    
+                    > li {
+                        flex-grow: 0;
+                        flex-shrink: 0;
+                        flex-basis: calc(25% - 5px);
+                        margin-bottom: 5px;
+    
+                        @include media-breakpoint-up(sm) {
+                            flex-basis: calc(20% - 5px);
+                        }
+                        
+                        @include media-breakpoint-up(xl) {
+                            margin-bottom: 23px !important;
+                            width: 100% !important;
+                        }
+                        
+                        > img {
+                            border: 1px solid #E9E4E7;
+                            
+                            &.flex-active {
+                                border: 1px solid #523061;
+                            }
+                        }
+                    }
+                }
+            }
+            
+            &.no-gallery {
+                .woocommerce-product-gallery {
+                    @include media-breakpoint-up(xl) {
+                        width: 33.3333% !important;
+                        margin: 0 !important;
+                        left: 0;
+                    }
+                }
+            }
+            
+            .summary {
+                .product-subtitle {
+                    color: $dark-blue;
+                    font-size: 16px;
+                    letter-spacing: 0.25px;
+                    line-height: (25/16);
+                    margin-bottom: 10px;
+                }
+                
+                .price {
+                    margin-bottom: 40px;
+
+                    .amount,
+                    .wdr_product_strikeout {
+                        color: $dark-blue;
+                        font-size: 20px;
+                        font-weight: bold;
+                        letter-spacing: 0.25px;
+                        line-height: (25/16);
+                    }
+
+                    ins {
+                        text-decoration: none;
+                    }
+
+                    del {
+                        color: $purple;
+                    }
+                }
+                
+                .woocommerce-product-details__short-description {
+                    margin-bottom: 40px;
+                }
+                
+
+                .wc-pao-addons-container {
+                    .wc-pao-addon-container {
+                        border-bottom: $light-purple solid 6px;
+                        margin-bottom: 25px;
+                        padding-bottom: 20px;
+
+                        .wc-pao-addon-name {
+                            display: block;
+                            font-weight: 700;
+                            font-size: 12px;
+                            letter-spacing: 1.5px;
+                            line-height: 1;
+                            text-transform: uppercase;
+                            padding-bottom: 10px;
+                            border-bottom: #E9E4E7 solid 3px;
+                            margin: 50px 0 20px;
+                            position: relative;
+                        }
+
+                        .wc-pao-addon-description {
+                            font-style: normal;
+                            padding: 0 20px;
+
+                            p {
+                                color: $dark-gray;
+                                font-size: 12px;
+                                letter-spacing: 0.5px;
+                                line-height: 24px;
+
+                            }
+                        }
+
+                        .wc-pao-addon-wrap {
+                            padding: 20px;
+                        }
+                    }
+
+                    #product-addons-total {
+                        display: none !important;
+
+                        .wc-pao-subtotal-line {
+                            .price {
+                                color: $purple;
+                                font-size: 20px;
+                                font-weight: bold;
+                                letter-spacing: 0.25px;
+                                line-height: (25/16);
+
+                                .amount {
+                                    color: $dark-blue;
+                                }
+                            }
+                        }
+                    }
+                }
+                
+                form.cart {
+                    > div.qty {
+                        display: none;
+                    }
+
+                    &.variations_form {
+                        margin-top: 2em;
+                    }
+                    
+                    // Variations
+                    .variations {
+                        .variation-label {
+                            font-weight: $font-weight-bold;
+                            font-size: 12px;
+                            letter-spacing: 1.5px;
+                            line-height: 1;
+                            text-transform: uppercase;
+                            padding-bottom: 10px;
+                            margin: 0 0 10px;
+                            display: block;
+                            position: relative;
+                            color: $heading-color;
+                        }
+
+                        td {
+                            padding-bottom: 30px;
+                        }
+                        
+                        select {
+                            min-width: 40%;
+                            padding-right: 85px !important;
+                        }
+                    }
+                    
+                    
+                    .woocommerce-variation-add-to-cart.variations_button {
+                        display: flex;
+                        flex-wrap: wrap;
+                        
+                        
+                        > .qty {
+                            flex: 0 0 100%;
+                            display: none;
+                        }
+                        
+                        .woocommerce-variation.single_variation {
+                            flex: 0 0 100%;
+                            order: 1;
+                        }
+                        
+                        .quantity {
+                            flex: 0 0 auto;
+                            order: 2;
+                        }
+                        
+                        .single_add_to_cart_button {
+                            flex: 0 0 auto;
+                            order: 3;
+                        }
+                    }
+                }
+                
+                #bulk-pricing {
+                    margin-bottom: -50px;
+                    
+                    #bulk-pricing-discount-information {
+                        padding: 0 20px 35px;
+                        color: $dark-blue;
+                        
+                        p {
+                            font-size: 12px;
+                        }
+                        
+                        ul {
+                            li {
+                                font-size: 12px;
+                                padding-left: 15px;
+                            }
+                        }
+                    }
+                }
+                
+                #free-gift-information {
+                    padding: 0 20px;
+                    
+                    p {
+                        font-size: 12px;
+                    }
+                    
+                    .free-gift-list {
+                        margin-top: 25px;
+                        
+                        ul {
+                            list-style: none;
+                            margin: 0;
+                            padding: 0;
+                            display: flex;
+                            flex-direction: column;
+                            
+                            @include media-breakpoint-up(sm) {
+                                flex-direction: row;
+                                justify-content: space-between;
+                                margin: 0 -10px;
+                            }
+                            
+                            li {
+                                list-style: none;
+                                display: flex;
+                                flex-direction: row;
+                                
+                                @include media-breakpoint-up(sm) {
+                                    flex-direction: column;
+                                    flex: 1 1 calc(33.3333% - 20px);
+                                    padding: 0 10px;
+                                }
+                                
+                                span {
+                                    display: block;
+                                    font-size: 12px;
+                                    margin-bottom: 10px;
+                                    
+                                    
+                                    &.thumbnail {
+                                        flex-basis: calc(33.333% - 20px);
+                                        padding-right: 20px;
+                                        
+                                        @include media-breakpoint-up(sm) {
+                                            flex-basis: auto;
+                                            padding-right: 0;
+                                        }
+                                        
+                                        img {
+                                            width: 100%;
+                                            height: auto;
+                                            display: block;
+                                        }
+                                    }
+                                    
+                                    &.meta {
+                                        flex-basis: 66.6666%;
+                                        
+                                        @include media-breakpoint-up(sm) {
+                                            flex-basis: auto;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Related Products.
+#related-products {
+    margin-top: 30px;
+    margin-bottom: 50px;
+    
+    hr {
+        width: 100%;
+        height: 3px;
+        border: none;
+        background-color: $light-purple;
+        
+        @include media-breakpoint-up(lg) {
+            margin-bottom: 80px;
+        }
+    }
+    
+    .wrapper {
+        flex-basis: 100%;
+        
+        .up-sells {
+            
+            h3 {
+                text-align: center;
+            }
+        }
+    }
+}
+
+// More Information
+#information {
+
+}
+
+// Product Reviews
+#reviews {
+
+}
+
+
+// Image gallery popup/lightbox
+.pswp {
+    
+    .pswp__bg {
+        background: $hover-overlay-bg;
+        background-color: rgba($dark-purple, 0.9);
+    }
+    
+    .pswp__caption {
+        display: none;
+    }
+}

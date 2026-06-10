@@ -1,0 +1,39 @@
+// Author Bio
+.author-bio {
+    @extend .col-12;
+    margin: 50px 0;
+    
+    .author-image {
+        @extend .col-8;
+        @extend .col-sm-4;
+        padding-bottom: 30px;
+        margin: -65px auto 0;
+        
+        @include media-breakpoint-up(sm) {
+            float: none;
+        }
+        
+        @include media-breakpoint-up(sm) {
+            padding-left: 30px;
+        }
+        
+        img {
+            width: 100%;
+            @extend .rounded-circle;
+            @extend .img-fluid;
+            display: block;
+        }
+    }
+    .author-info {
+        @extend .col-12;
+        @extend .col-sm-7;
+        font-size: 15px;
+        line-height: (25 / 15);
+        color: #828282;
+        padding-bottom: 30px;
+        
+        @include media-breakpoint-up(sm) {
+            padding-top: 30px;
+        }
+    }
+}

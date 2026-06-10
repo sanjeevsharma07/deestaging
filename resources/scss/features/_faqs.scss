@@ -1,0 +1,77 @@
+#faq-block {
+    margin: 30px 0;
+    padding: 0;
+    
+    .group-holder {
+        margin: 20px 0;
+        
+        .faq-item {
+            @extend .col-12;
+            @extend .col-sm-8;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            
+            .collapse-heading {
+                position: relative;
+                
+                h4 {
+                    margin: 0;
+                    padding: 0;
+                    
+                    a {
+                        display: block;
+                        font-weight: normal;
+                        text-decoration: none;
+                        margin: 0;
+                        padding: 10px 15px;
+                        
+                        &:after {
+                            font-family: $fontAwesome;
+                            content: "\f077";
+                            font-weight: 900;
+                            position: absolute;
+                            right: 10px;
+                            top: 12px;
+                            font-size: 20px;
+                        }
+                        
+                        &.collapsed:after {
+                            content: "\f078";
+                        }
+                    }
+                }
+            }
+            .collapse-inner {
+                font-family: $bodyFont;
+                font-size: 14px;
+                color: #585352;
+                line-height: 1.78571;
+                margin: 0 0 10px 15px;
+            }
+        }
+    }
+}
+.expand-collapse {
+    
+    a {
+        font-size: 12px;
+        color: #383130;
+    }
+    .expand-all {
+        margin-right: 15px;
+        
+        &:before {
+            font-family: $fontAwesome;
+            content: "\f175\00a0";
+        }
+    }
+    .collapse-all {
+        
+        &:before {
+            font-family: $fontAwesome;
+            content: "\f176\00a0";
+        }
+    }
+}

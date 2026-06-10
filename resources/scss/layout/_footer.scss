@@ -1,0 +1,310 @@
+footer {
+    background-color: $white;
+
+    .footer-top {
+        padding: 5%;
+
+        h3,
+        p {
+            color: $body-text-color;
+        }
+        
+        > .container-fluid {
+            > .row {
+                @include media-breakpoint-up(md) {
+                    justify-content: space-between;
+                }
+            }
+        }
+        
+        .footer-column {
+            @extend .col-12;
+            @extend .col-md-6;
+            @extend .col-lg-4;
+            @extend .col-xl-3;
+            margin-bottom: 40px;
+            
+            @include media-breakpoint-up(md) {
+                margin-bottom: 55px;
+            }
+    
+            @include media-breakpoint-up(lg) {
+                margin-bottom: 0;
+            }
+            
+            h5 {
+                border-bottom: $light-purple 3px solid;
+                padding-bottom: 12px;
+            }
+            
+            &:last-child {
+                @include media-breakpoint-up(md) {
+                    margin-bottom: 0;
+                }
+            }
+            
+        }
+        
+        .open-content-column {
+            
+            > div {
+                padding-left: 25px;
+                position: relative;
+                margin-bottom: 30px;
+                
+                &::after {
+                    @include fontawesome();
+                    color: $purple;
+                    position: absolute;
+                    top: -3px;
+                    left: 0;
+                    font-size: 20px;
+                }
+            }
+            .address {
+                &::after {
+                    content: '\f3c5';
+                }
+            }
+    
+            .phone {
+                &::after {
+                    content: '\f3cd';
+                }
+            }
+        }
+        
+        .menu-column {
+            ul {
+                margin: 0 0 0.5em;
+                padding: 0;
+
+                li {
+                    display: block;
+                    position: relative;
+                    margin-bottom: 5px;
+                    padding-left: 18px;
+
+                    &:before {
+                        border: solid 3px $purple;
+                        content: '';
+                        position: absolute;
+                        top: 12px;
+                        left: 0;
+                    }
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+                    a {
+                        display: block;
+                        font-size: 18px;
+                        color: $dark-gray;
+                        
+                        &:hover {
+                            text-decoration: underline;
+                            color: $alt-link-color;
+                        }
+                    }
+                }
+            }
+        }
+        
+        .newsletter-column {
+            @extend .col-md-12;
+            @extend .col-xl-4;
+            @include media-breakpoint-up(xl) {
+                border-left: #E9E4E7 solid 1px;
+                padding-left: 30px;
+            }
+            
+            form {
+                margin-top: 30px;
+                
+                div.fieldset {
+                    display: flex;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+                    
+                    input {
+                        min-width: 0;
+                    }
+    
+                    .newsletter-signup-text {
+                        flex-grow: 0;
+                        flex-shrink: 1;
+                        flex-basis: 100%;
+                        
+                        @include media-breakpoint-up(sm) {
+                            flex-basis: calc(100% - 149px);
+                        }
+    
+                        @include media-breakpoint-up(lg) {
+                            flex-basis: 100%;
+                        }
+                        
+                        @include media-breakpoint-up(xl) {
+                            flex-basis: calc(100% - 109px);
+                        }
+                        
+                        input {
+                            width: 100%;
+                            border: #ddd solid 1px;
+                        }
+                    }
+    
+                    .newsletter-signup-submit {
+    
+                        @include media-breakpoint-only(xs) {
+                            margin-top: 5px;
+                            flex-basis: 100%;
+                        }
+    
+                        @include media-breakpoint-only(lg) {
+                            margin-top: 5px;
+                            flex-basis: 100%;
+                        }
+    
+                        @include media-breakpoint-up(xl) {
+                            flex-basis: auto;
+                        }
+    
+                        .button {
+                            padding: 20px 40px;
+    
+                            @include media-breakpoint-up(xl) {
+                                padding: 20px 20px;
+                            }
+                        }
+                    }
+                }
+            }
+            
+            img {
+                margin-top: 20px;
+            }
+        }
+    }
+
+    .footer-bottom {
+        padding: 20px 0;
+
+        >  .container-fluid {
+            border-top: $light-purple solid 1px;
+            padding-top: 28px;
+        }
+        // Copyright Menu
+        .copyright {
+            @extend .col-12;
+            @extend .col-lg-9;
+            text-align: center;
+            font-size: 12px;
+            line-height: (18/12);
+
+            @include media-breakpoint-up(md) {
+                text-align: left;
+            }
+
+            @include media-breakpoint-up(lg) {
+                font-size: 11px;
+            }
+
+            @include media-breakpoint-up(xl) {
+                font-size: 12px;
+            }
+
+
+            .blog-info {
+                display: block;
+                vertical-align: middle;
+                color: #aaaaaa;
+                margin-bottom: 20px;
+                font-weight: $font-weight-medium;
+
+                @include media-breakpoint-up(lg) {
+                    display: inline-block;
+                    margin-bottom: 0;
+                    margin-right: 15px;
+                    padding-right: 15px;
+                    border-right: $light-purple solid 1px;
+                }
+            }
+            .copyright-menu {
+                display: block;
+                vertical-align: middle;
+                margin-bottom: 20px;
+                position: relative;
+
+                @include media-breakpoint-up(lg) {
+                    display: inline-block;
+                    margin-bottom: 0;
+                    top: 1px;
+                }
+                ul {
+                    margin: 0;
+                    padding: 0;
+                    list-style-type: none;
+
+                    li {
+                        display: block;
+                        text-align: center;
+                        margin-bottom: 10px;
+
+                        @include media-breakpoint-up(md) {
+                            display: inline-block;
+                            margin-right: 15px;
+                            margin-bottom: 0;
+                        }
+
+                        &:last-child {
+                            margin-right: 0;
+                        }
+                        a {
+                            color: $dark-gray;
+                            font-weight: $font-weight-medium;
+                        }
+                    }
+                }
+            }
+        }
+
+        // Social Media
+        .social-media {
+            @extend .col-12;
+            @extend .col-lg-3;
+            text-align: center;
+
+            @include media-breakpoint-up(lg) {
+                text-align: right;
+            }
+            ul {
+                margin: 0;
+                padding: 0;
+
+                li {
+                    display: inline-block;
+                    list-style: none;
+                    margin-right: 25px;
+
+                    &:last-child {
+                        margin-right: 0;
+                    }
+                    a {
+                        display: block;
+                        font-weight: 900;
+                        color: #aaaaaa;
+
+                        i {
+                            font-family: $fontAwesomeBrands;
+                        }
+                        &:hover {
+                            color: $primary-link-color;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .back-to-top {
+        display: none;
+    }
+}

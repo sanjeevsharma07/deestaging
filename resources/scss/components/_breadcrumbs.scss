@@ -1,0 +1,14 @@
+#breadcrumbs {
+    padding: 0 0 20px;
+    color: $dark-purple;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    line-height: 1;
+    margin-bottom: 30px;
+    border-bottom: $light-purple solid 1px;
+    flex-basis: 100%;
+    
+    @include media-breakpoint-up(md) {
+        margin-bottom: 50px;
+    }
+}

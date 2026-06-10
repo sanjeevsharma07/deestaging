@@ -1,0 +1,21 @@
+// Post Meta
+.post-meta {
+    .post-title {
+        @include webfont(600);
+        font-size: 24px;
+        line-height: (30 / 24);
+        color: $heading-color;
+    }
+    .post-date,
+    .post-author,
+    .post-categories,
+    .delimiter {
+        display: inline-block;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+    }
+    .delimiter {
+        padding: 0 10px;
+    }
+}

@@ -1,0 +1,291 @@
+.woocommerce {
+    
+    .woocommerce-MyAccount-navigation {
+        @extend .d-none;
+        @extend .d-lg-block;
+        @extend .col-lg-3;
+        @extend .col-xl-2;
+        
+        ul {
+            margin: 0;
+            
+            li {
+                list-style: none;
+                
+                a {
+                    position: relative;
+                    left: 0;
+                    transition: all .3s ease;
+                    font-size: 14px;
+                    letter-spacing: 1px;
+                    line-height: 14px;
+                    text-transform: uppercase;
+                    font-weight: 500;
+    
+                    &::before {
+                        content: '\f105';
+                        font-family: $fa_regular;
+                        opacity: 0;
+                        position: absolute;
+                        left: -15px;
+                        top: -2px;
+                        display: inline-block;
+                        transition: all .3s ease;
+                    }
+    
+                    &:hover {
+                        left: 15px;
+                        color: $primary-link-color;
+                        text-decoration: none;
+    
+                        &::before {
+                            opacity: 1;
+                        }
+                    }
+                }
+                
+                &.is-active {
+                    a {
+                        position: relative;
+                        left: 15px;
+                        color: $primary-link-color;
+    
+                        &::before {
+                            opacity: 1;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .woocommerce-MyAccount-content {
+        @extend .col-12;
+        @extend .col-lg-9;
+        @extend .col-xl-10;
+        
+        .u-columns {
+            margin: 20px 0 0;
+            
+            .woocommerce-Address {
+                padding: 0;
+            }
+        }
+        
+        // Order Listing
+        .woocommerce-MyAccount-orders {
+    
+            @include media-breakpoint-up(md) {
+                border: none;
+                border-radius: none;
+            }
+            
+            .woocommerce-orders-table__row {
+                .woocommerce-orders-table__cell {
+                    padding: 8px;
+                    
+                    &-order-actions {
+                        a {
+    
+                            @include media-breakpoint-up(md) {
+                                margin-right: 10px;
+                                padding: 10px;
+                                background-color: #fff;
+                                color: $primary-link-color;
+                                border: none;
+                                box-shadow: none;
+                                
+                                &:hover {
+                                    background-color: #fff !important;
+                                    color: $primary-btn-hover !important;
+                                }
+    
+                            }
+                
+                            &:nth-of-type(2) {
+                                margin-right: 0;
+                            }
+                        }
+    
+                        @include media-breakpoint-only(sm) {
+                            a {
+                                margin: 0 5px;
+                            }
+                        }
+            
+                        @include media-breakpoint-down(xs) {
+                            text-align: center !important;
+                
+                            &::before {
+                                display: none;
+                            }
+                
+                            a {
+                                margin: 0 0 15px 0;
+                                width: 100%;
+                                display: block;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        
+        
+        //  Account Details
+        .woocommerce-EditAccountForm.edit-account {
+            // Password change section
+            fieldset {
+                margin-top: 35px;
+                
+                .form-row {
+                    &::before, &::after {
+                        display: none;
+                    }
+                    
+                    label {
+                        flex: 0 0 100%;
+                    }
+                    
+                    .password-input {
+                        flex: 0 0 100%;
+                    }
+                }
+            }
+            
+            p:last-of-type {
+                margin-top: 30px;
+            }
+        }
+    }
+    .col-1,
+    .col-2 {
+        max-width: 100%;
+    }
+    .addresses {
+        
+        .address {
+            margin-bottom: 20px;
+            
+            @include media-breakpoint-up(md) {
+                margin-bottom: 0;
+            }
+        }
+    }
+    .form-row-first,
+    .form-row-last {
+        
+        @include media-breakpoint-down(md) {
+            width: 100% !important;
+        }
+    }
+    .woocommerce-order-details {
+        margin: 20px 0 0;
+        
+        .order_details {
+            margin: 0 0 20px;
+
+            .wc-item-meta {
+
+                .wc-item-meta-label {
+                    float: none;
+                }
+                p {
+                    display: inline-block;
+                }
+            }
+        }
+    }
+    .woocommerce-customer-details {
+
+        .woocommerce-column {
+            margin: 0 0 20px;
+            padding: 0 !important;
+        }
+    }
+    .woocommerce-Button {
+        @extend %button;
+        background: $primary-link-color !important;
+        color: $white !important;
+
+        &:hover {
+            background: #0074b3 !important;
+            color: $white !important;
+        }
+    }
+    
+    
+    // Register form
+    .woocommerce-form-register {
+        .woocommerce-form-row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        
+            > *:not(.woocommerce-Button) {
+                flex: 0 0 100%;
+            }
+        }
+    }
+    
+    //login form
+    .woocommerce-form-login {
+        .woocommerce-form-row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            
+            > * {
+                flex: 0 0 100%;
+            }
+        }
+        
+        .form-row {
+            .woocommerce-form__label-for-checkbox {
+                flex: 0 0 100%;
+            }
+        }
+        
+        .lost_password {
+            a {
+                font-size: 12px;
+            }
+        }
+    }
+
+    .woocommerce-address-fields {
+
+        &__field-wrapper {
+            display: flex;
+            flex-direction: column;
+
+            @include media-breakpoint-up(lg) {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            p {
+                label {
+                    display: block;
+                }
+
+                &.form-row {
+                    @include media-breakpoint-up(lg) {
+                        flex: 0 0 50%;
+                    }
+                    .woocommerce-input-wrapper {
+                        width: 100%;
+
+                        input {
+                            width: 100%;
+                        }
+                    }
+
+                    &.form-row-wide {
+                        @include media-breakpoint-up(lg) {
+                            flex: 0 0 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,38 @@
+// PREV / NEXT BUTTONS
+.facetwp-pager {
+    text-align: center;
+    
+    .facetwp-page:not(.spacer) {
+        @extend .btn-primary;
+        display: inline-block;
+        margin-right: 6px;
+    }
+}
+
+.post-listing-nav {
+    
+    .load-more {
+        font-size: 16px;
+        font-weight: 700;
+        padding: 10px 15px;
+        cursor: pointer;
+        background: $alt-link-color;
+        background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.05)), $alt-link-color;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36);
+        border-bottom: none;
+        color: #fff;
+        transition: none;
+        border-radius: 2px;
+    }
+    .loading {
+        color: #2F2929;
+        text-transform: uppercase;
+        font-size: 20px;
+        font-weight: 700;
+        min-height: 35px;
+        img {
+            display: inline-block;
+            height: 30px;
+        }
+    }
+}

@@ -1,0 +1,104 @@
+// Comments
+.comments-template {
+
+    .comment-count {
+        @include webfont();
+        font-size: 20px;
+        line-height: 45px;
+        text-transform: uppercase;
+        color: $heading-color;
+    }
+    
+    #comments {
+
+        .comment-list {
+            margin: 15px 0 20px;
+        
+            .comment {
+                border-bottom: solid 1px #e2e2e2;
+                list-style: none;
+                margin: 0;
+                padding-top: 40px;
+                padding-bottom: 40px;
+
+                &:first-child {
+                    border-top: solid 1px #e2e2e2;
+                }
+                .comment-wrap {
+                    @extend .row;
+
+                    .comment-left-column {
+                        @extend .col-12;
+                        @extend .col-md-2;
+
+                        .avatar {
+                            display: inline-block;
+                            vertical-align: top;
+                            margin-bottom: 20px;
+                            
+                            @include media-breakpoint-up(sm) {
+                                margin-bottom: 0;
+                            }
+                        }
+                        .comment-meta {
+                            display: inline-block;
+                            vertical-align: top;
+                            margin-left: 15px;
+
+                            .comment-author-name {
+                                font-style: normal;
+                                display: block;
+                                text-transform: uppercase;
+                            }
+                            .comment-date {
+                                display: block;
+                            }
+                        }
+                    }
+                    .comment-right-column {
+                        @extend .col-12;
+                        @extend .col-md-10;
+                    }
+                }
+                .children {
+                    padding-left: 50px;
+
+                    .comment {
+                        border-top: none;
+                        border-bottom: none;
+                    }
+                }
+            }
+        }
+    }
+    #respond {
+        background: #F9F7F8;
+        padding: 42px 52px;
+        
+        textarea#comment {
+            background-color: #fff;
+            width: 100%;
+            border: $purple solid 1px;
+        }
+        .form-submit {
+
+            input#comment-submit {
+                @extend %button;
+                background: $primary-link-color;
+                color: #fff;
+                text-decoration: none;
+    
+                &:hover {
+                    color: #fff;
+                    background: $primary-btn-hover;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+    
+    .akismet_comment_form_privacy_notice {
+        margin-top: 25px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,99 @@
+// Filters
+.filter-wrapper {
+    border-top: solid 1px #ccc;
+    margin: 50px 0 0;
+    padding: 40px 0 20px;
+
+    .filter {
+        @extend .col-sm-6;
+        text-align: left;
+        margin: 0;
+        padding: 0;
+
+        @include media-breakpoint-up(md) {
+            padding: 0 15px 0 0;
+        }
+
+        label {
+            display: inline;
+        }
+
+        &.search {
+            margin-top: 30px;
+
+            @include media-breakpoint-up(sm) {
+                margin: 0;
+                padding: 0;
+            }
+        }
+
+        &.reset {
+            display: none;
+            @extend .col-12;
+            @extend .col-sm-12;
+            text-align: center;
+            margin-top: 20px;
+
+            &.filtered {
+                display: block;
+            }
+
+            button.reset {
+                font-size: 12px;
+                text-transform: uppercase;
+                border: none;
+                background-color: transparent;
+                color: $dark-purple;
+                cursor: pointer;
+
+                &:hover {
+                    color: $primary-btn-hover;
+                }
+            }
+        }
+
+        .facetwp-facet {
+            width: 100%;
+            position: relative;
+            margin: 0;
+
+            .select2-container {
+                width: 100% !important;
+            }
+
+            .facetwp-input-wrap {
+                display: block;
+
+                input.facetwp-search {
+                    width: 100%;
+                    color: $body-text-color;
+                    font-family: $bodyFont;
+                    font-size: 18px;
+                    font-weight: 300;
+                    line-height: normal;
+                    padding: 8px 15px !important;
+                    height: 56px;
+                }
+
+                .facetwp-icon {
+                    opacity: 1;
+                    right: 15px;
+                    top: 0;
+                    z-index: 1;
+                    font-style: normal;
+
+                    &:before {
+                        width: 24px;
+                        height: 24px;
+                        background-image: none;
+                        content: '\f002';
+                        font-family: $fontAwesome;
+                        color: $purple;
+                        font-size: 20px;
+                        line-height: 2.6;
+                    }
+                }
+            }
+        }
+    }
+}

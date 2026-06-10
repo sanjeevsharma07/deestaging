@@ -1,0 +1,61 @@
+
+
+// Overlay Style
+//.pum.pum-overlay{
+//    background-color: rgba($bg-color-dark, 0.5);
+//
+//    .pum-container{
+//        padding: 40px;
+//        box-shadow: 1px 3px 20px $bg-color-dark;
+//
+//        .pum-content{
+//
+//        }
+//        button.pum-close{
+//            position: absolute;
+//            right: 0;
+//            top: 0;
+//            margin: 0;
+//            line-height: 16px;
+//            font-size: 16px;
+//        }
+//    }
+//}
+
+// Inline top bar style
+.pum.pum-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    width: 100%;
+    height: auto;
+    background-color: #f1f1f1;
+
+    .pum-container{
+        display: block;
+        position: relative !important;
+        background-color: transparent;
+        width: 100% !important;
+        padding: 10px !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        min-width: 0 !important;
+        max-width: 1400px !important;
+
+        .pum-content{
+            display: block;
+            margin: 0px auto;
+            width: 100% !important;
+        }
+        button.pum-close{
+            position: absolute;
+            right: 0;
+            top: 0;
+            margin: 0;
+            line-height: 16px;
+            font-size: 16px;
+        }
+    }
+}

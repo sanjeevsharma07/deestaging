@@ -1,0 +1,389 @@
+.woocommerce-checkout {
+
+    .form-row-first,
+    .form-row-first,
+    .form-row-last,
+    .form-row-last {
+        float: none !important;
+        width: 100% !important;
+    }
+
+    #customer_details {
+        padding-bottom: 40px;
+
+        .woocommerce-shipping-fields__field-wrapper,
+        .woocommerce-billing-fields__field-wrapper,
+        .woocommerce-additional-fields__field-wrapper {
+            > p {
+                margin-bottom: 18px;
+
+                label {
+                    color: #3c3c3c;
+                    margin-bottom: 0;
+                }
+            }
+        }
+
+        .woocommerce-additional-fields {
+            .woocommerce-additional-fields__field-wrapper {
+                textarea#order_comments {
+                    border: 1px solid #dadada;
+                }
+            }
+        }
+
+    }
+    .woocommerce-info,
+    .woocommerce-error {
+        padding-left: 50px !important;
+        padding-right: 30px !important;
+    }
+    .form-row.notes {
+        display: block;
+    }
+    .woocommerce-input-wrapper {
+        width: 100%;
+
+        .select2-container {
+            width: 100% !important;
+        }
+        
+        .select2-selection {
+            border-radius: 0;
+            height: auto;
+        }
+        .input-text,
+        textarea {
+            padding: 8px 15px !important;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__arrow {
+            height: 100%;
+        }
+    }
+    .payment_methods {
+
+        li {
+            list-style: none;
+        }
+    }
+
+    #order_review_heading {
+        padding: 0 20px;
+    }
+    #order_review.woocommerce-checkout-review-order {
+        padding: 0 20px;
+        width: 100%;
+
+        @include media-breakpoint-up(lg) {
+            max-width: 70%;
+        }
+
+        @include media-breakpoint-up(xl) {
+            max-width: 48%;
+        }
+
+        .shop_table.woocommerce-checkout-review-order-table {
+            display: flex;
+            flex-wrap: wrap;
+
+            @include media-breakpoint-up(sm) {
+                display: table;
+            }
+
+            thead, tbody, tfoot {
+                font-size: 16px;
+            }
+
+            thead {
+                display: none;
+
+                @include media-breakpoint-up(sm) {
+                    display: table-header-group;
+                }
+            }
+
+            tbody {
+                display: flex;
+                flex-wrap: wrap;
+                flex: 0 0 100%;
+
+                @include media-breakpoint-up(sm) {
+                    display: table-row-group;
+                }
+
+                tr {
+                    &:nth-of-type(even) {
+                        @include media-breakpoint-down(xs) {
+                            background-color: $light-gray;
+                        }
+                    }
+                }
+            }
+
+            tfoot {
+                display: flex;
+                flex-wrap: wrap;
+                flex: 0 0 100%;
+
+                @include media-breakpoint-up(sm) {
+                    display: table-footer-group;
+                }
+
+                tr {
+                    display: flex;
+                    flex-wrap: wrap;
+
+                    @include media-breakpoint-up(sm) {
+                        display: table-row;
+                    }
+                    th, td {
+                        @include media-breakpoint-down(xs) {
+                            border: none;
+                            vertical-align: top;
+                        }
+                    }
+
+                    th {
+                        flex: 0 0 100%;
+                        padding-bottom: 0;
+
+                        @include media-breakpoint-up(sm) {
+                            padding-bottom: 20px;
+                        }
+                    }
+
+                    td {
+                        flex: 0 0 100%;
+                    }
+                }
+            }
+
+            tr {
+                flex: 0 0 100%;
+
+                &.cart_item {
+                    display: flex;
+                    flex-wrap: wrap;
+
+                    @include media-breakpoint-up(sm) {
+                        display: table-row;
+                    }
+
+                    td {
+                        @include media-breakpoint-down(xs) {
+                            border: none !important;
+                        }
+
+                        &.product-name {
+                            flex: 0 0 100%;
+
+                            @include media-breakpoint-up(sm) {
+                                width: 40%;
+                            }
+                        }
+
+                        &.product-unit-price {
+                            flex: 0 0 50%;
+                            font-weight: $fw-300;
+
+                            &::before {
+                                content: 'Price';
+                                display: block;
+                                margin-bottom: 10px;
+                            }
+
+                            @include media-breakpoint-up(sm) {
+                                width: 30% !important;
+
+                                &::before {
+                                    display: none;
+                                }
+                            }
+                        }
+
+                        &.product-total {
+                            flex: 0 0 50%;
+
+                            &::before {
+                                content: 'Total';
+                                display: block;
+                                margin-bottom: 10px;
+                            }
+
+                            @include media-breakpoint-up(sm) {
+                                width: 30% !important;
+
+                                &::before {
+                                    display: none;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+
+            tbody {
+                tr.cart_item {
+                    td {
+                        border: none;
+                        color: #3c3c3c;
+                        padding-top: 20px;
+                        padding-bottom: 20px;
+
+                        &.product-name {
+                            .product-quantity {
+                                color: $dark-gray;
+                            }
+                            dl.variation {
+                                font-size: 13px;
+                                dt {
+                                    font-weight: $fw-500;
+                                }
+                            }
+                        }
+
+                        &.product-total {
+                            padding-top: 5px;
+                        }
+                    }
+                }
+            }
+
+            tfoot {
+                tr {
+                    th, td {
+                        font-weight: $fw-500;
+                    }
+
+                    th {
+                        padding-bottom: 12px;
+                    }
+                }
+
+                tr.order-total {
+                    th, td {
+                        font-weight: $fw-700;
+                    }
+
+                    @include media-breakpoint-down(xs) {
+                        font-size: 19px;
+                        background-color: $light-gray;
+                    }
+                }
+            }
+        }
+
+        // PAYMENT BOX
+        #payment {
+            .payment_methods {
+                // AUTHORIZE.NET CC
+                li.payment_method_authorize_net_cim_credit_card {
+                    div.payment_box {
+                       fieldset {
+                           div.wc-authorize-net-cim-credit-card-new-payment-method-form {
+                               #wc-authorize-net-cim-credit-card-account-number_field {
+                                   input {
+                                       color: #3c3c3c;
+                                       font-weight: $fw-500;
+                                       font-size: 19px;
+
+                                       @include input-placeholder {
+                                           color: $light-gray;
+                                       }
+
+                                       @include media-breakpoint-down(xs) {
+                                           background-image: none !important;
+                                           font-size: 15px;
+
+                                           @include input-placeholder {
+                                               font-size: 15px;
+
+                                           }
+                                       }
+                                   }
+                               }
+                               #wc-authorize-net-cim-credit-card-expiry_field {
+                                   @include media-breakpoint-up(sm) {
+                                       width: 47% !important;
+                                       float: left !important;
+                                   }
+
+                                   input {
+                                       color: #3c3c3c;
+                                       font-weight: $fw-500;
+                                       font-size: 19px;
+
+                                       @include input-placeholder {
+                                           color: $light-gray;
+                                       }
+
+                                       @include media-breakpoint-down(xs) {
+                                           background-image: none !important;
+                                           font-size: 15px;
+
+                                           @include input-placeholder {
+                                               font-size: 15px;
+
+                                           }
+                                       }
+                                   }
+                               }
+                               #wc-authorize-net-cim-credit-card-csc_field {
+                                   @include media-breakpoint-up(sm) {
+                                       width: 47% !important;
+                                       float: right !important;
+                                   }
+
+                                   input {
+                                       color: #3c3c3c;
+                                       font-weight: $fw-500;
+                                       font-size: 19px;
+
+                                       @include input-placeholder {
+                                           color: $light-gray;
+                                       }
+
+                                       @include media-breakpoint-down(xs) {
+                                           background-image: none !important;
+                                           font-size: 15px;
+
+                                           @include input-placeholder {
+                                               font-size: 15px;
+
+                                           }
+                                       }
+                                   }
+                               }
+                           }
+                       }
+                    }
+                }
+            }
+        }
+    }
+}
+
+#wl-wrapper .wl-actions-table {
+
+    td {
+        max-width: none;
+    }
+}
+
+.woocommerce-checkout-review-order-table {
+    
+    .product-unit-price {
+        width: 30%;
+    }
+    .product-total {
+        width: 40% !important;
+    }
+}
+
+.woocommerce-order {
+    
+    p.woocommerce-notice {
+        margin: 0 0 25px;
+    }
+}

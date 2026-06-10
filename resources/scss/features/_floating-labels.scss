@@ -1,0 +1,43 @@
+/**
+ * To activate manually add class to form wrapper; 'floating-labels'
+ * - Ninja: Advanced > Display Settings > Advanced > Custom Class Names > Wrapper
+ * - Gravity:Form Settings > CSS Class Name
+ *
+ * To Disable an input element from floating manually add to element: 'label-static'
+ */
+
+.floating-labels {
+
+  // Float label over input.
+  .floating-label {
+    position: relative;
+
+    // Float label v-centered over input field.
+    label {
+      line-height: 1;
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      transition: all ease 0.25s;
+      z-index: 20;
+    }
+
+    &.fl-textarea label {
+      top: 5%;
+      transform: none;
+    }
+  }
+
+  // Move label up on focus.
+  .floating-label.label-static,
+  .label-static .floating-label,
+  .floating-label.floating-label-focus {
+    label {
+      font-size: 0.7em;
+      top: 0;
+      transform: translateY(0);
+    }
+  }
+
+} // .floating-labels

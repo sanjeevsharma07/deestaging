@@ -1,0 +1,21 @@
+#right #sidebar {
+    @extend .col-sm-4;
+    @extend .col-md-3;
+    padding-top: 20px;
+    
+    @include media-breakpoint-up(md) {
+        padding-top: 0;
+    }
+    
+    a[data-solarbox] {
+        
+        i {
+            font-size: 26px;
+            font-weight: 700;
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 20px;
+        }
+    }
+}

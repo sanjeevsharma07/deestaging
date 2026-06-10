@@ -1,0 +1,137 @@
+.woocommerce {
+    
+    .quantity {
+        .qty {
+            width: 4.231em;
+            text-align: left;
+        }
+    }
+    
+    .coupon {
+        
+        #coupon_code {
+            width: 100% !important;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            
+            @include media-breakpoint-up(md) {
+                max-width: 160px !important;
+                margin-bottom: 0;
+            }
+        }
+        
+        .button {
+            
+            @include media-breakpoint-down(sm) {
+                width: 100% !important;
+            }
+        }
+    }
+    
+    .woocommerce-info,
+    .woocommerce-error {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding: 1em 2em 1em 3.5em;
+    }
+    
+    th,
+    td {
+        max-width: none;
+        
+        &.product-thumbnail {
+            max-width: 200px;
+        }
+    }
+    
+    .ml-responsive-table .ml-grid {
+        padding: 15px;
+        
+        .ml-title.col-1,
+        .ml-title.col-0 {
+            display: none;
+        }
+    }
+    
+    .ml-table {
+        
+        .button {
+            display: block;
+            width: 100%;
+        }
+    }
+    
+    .cart-collaterals {
+        margin-top: 30px;
+        
+        .product {
+            
+            .price {
+                font-size: 16px;
+            }
+        }
+
+        .cross-sells {
+            ul.product-loop.products {
+                &:before, &:after {
+                    display: none;
+                }
+
+                .product {
+                    width: auto;
+                    flex: 0 0 100%;
+                    margin-bottom: 25px;
+
+                    @include media-breakpoint-up(lg) {
+                        flex: 0 0 50%;
+                    }
+
+                    @include media-breakpoint-up(xl) {
+                        flex: 0 auto 33.3333%;
+                    }
+
+                    &--inner {
+                        // padding: 0;
+                    }
+                }
+            }
+        }
+    }
+    
+    .cart .button,
+    #respond input#submit.alt,
+    a.button.alt,
+    button.button.alt,
+    input.button.alt {
+        @extend %button;
+        background: $primary-link-color;
+        color: #fff;
+        
+        &:hover {
+            background: $primary-btn-hover;
+        }
+    }
+    
+    #respond input#submit.disabled,
+    #respond input#submit:disabled,
+    #respond input#submit:disabled[disabled],
+    a.button.disabled,
+    a.button:disabled,
+    a.button:disabled[disabled],
+    button.button.disabled,
+    button.button:disabled,
+    button.button:disabled[disabled],
+    input.button.disabled,
+    input.button:disabled,
+    input.button:disabled[disabled] {
+        @extend %button;
+        @extend .btn-primary;
+        pointer-events: none;
+        
+        &:hover {
+            background: $primary-link-color;
+            color: #fff;
+            text-decoration: none;
+        }
+    }
+}

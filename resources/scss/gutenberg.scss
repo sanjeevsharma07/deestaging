@@ -1,0 +1,18 @@
+@import "vars";
+
+@import "../bootstrap/scss/functions";
+@import "../bootstrap/scss/variables";
+@import "../bootstrap/scss/mixins";
+@import "../bootstrap/scss/root";
+@import "../bootstrap/scss/grid";
+@import "../bootstrap/scss/utilities";
+@import "features/pageblocks-globals";
+
+
+@include media-breakpoint-up(sm) {
+    body.gutenberg-editor-page .editor-post-title__block,
+    body.gutenberg-editor-page .editor-default-block-appender,
+    body.gutenberg-editor-page .editor-block-list__block {
+	    max-width:	1170px !important;
+    }
+}

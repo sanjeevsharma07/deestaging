@@ -1,0 +1,73 @@
+// Discount Rules Table
+.wdr_table_content_advance_con {
+    .wdr_table_content_advance_table_container {
+        margin: 20px;
+        background-color: $light-gray;
+        border-top: $light-purple solid 1px;
+        border-bottom: $light-purple solid 1px;
+
+        .wdr_table_content_advance_item {
+            display: flex;
+            flex-direction: row;
+            align-content: flex-start;
+            align-items: center;
+            color: $dark-gray;
+            font-size: 12px;
+            letter-spacing: 1.5px;
+            line-height: 12px;
+            height: 30px;
+            border-bottom: $light-purple solid 1px;
+            padding: 0 20px;
+
+            &:last-child {
+                border-bottom: none;
+            }
+
+            > .wdr_bulk_table_td {
+                display: block;
+                flex-basis: 50%;
+                text-align: center;
+
+                @include media-breakpoint-up(sm) {
+                    flex-basis: 33.333%;
+                }
+                @include media-breakpoint-up(md) {
+                    flex-basis: 50%;
+                }
+
+                @include media-breakpoint-up(lg) {
+                    flex-basis: 20%;
+                }
+            }
+
+            &.header {
+                color: $dark-blue;
+                font-size: 12px;
+                letter-spacing: 1.5px;
+                line-height: 1;
+                text-transform: uppercase;
+
+                > span {
+                    display: block;
+                    flex-basis: 50%;
+                    text-align: center;
+
+                    @include media-breakpoint-up(sm) {
+                        flex-basis: 33.333%;
+                    }
+                    @include media-breakpoint-up(md) {
+                        flex-basis: 50%;
+                    }
+
+                    @include media-breakpoint-up(lg) {
+                        flex-basis: 20%;
+                    }
+                }
+            }
+        }
+    }
+
+    .wdr_table_content_adv_anchor {
+        font-size: 12px;
+    }
+}

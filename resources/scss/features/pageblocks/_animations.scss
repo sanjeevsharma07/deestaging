@@ -1,0 +1,32 @@
+.has_js {
+
+    .pageblock {
+
+        /* Example Animation Definition Start */
+        .pageblock-inner {
+            transition: transform 0.5s, opacity 1s;
+            transform: translate(400px);
+            overflow: hidden;
+            opacity: 0;
+        }
+
+        &:nth-child(odd) {
+
+            .pageblock-inner {
+                transform: translate(-400px);
+            }
+        }
+
+        /* Active Page Block State */
+        &.active {
+
+            .pageblock-inner {
+                opacity: 1;
+                transform: translate(0);
+            }
+        }
+        /* Example Animation Definition End */
+    }
+    // end .pageblock
+
+}// Has js

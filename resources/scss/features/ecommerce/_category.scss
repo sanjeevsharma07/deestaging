@@ -1,0 +1,179 @@
+.woocommerce ul.products {
+    padding: 0;
+    margin: 0;
+    
+    li.product {
+        @extend .col-sm-6;
+        @extend .col-md-3;
+        margin: 0 0 40px;
+        list-style: none;
+        position: relative;
+        
+        &.first {
+            clear: both;
+        }
+        .onsale {
+            position: absolute;
+            top: 0;
+            left: 15px;
+            right: auto;
+        }
+    }
+    
+    &.parent_cat {
+        li.product {
+            @extend .col-12;
+            @extend .col-sm-6;
+            @extend .col-lg-4;
+            margin: 0 0 40px;
+            list-style: none;
+            position: relative;
+    
+            .category-image-wrap {
+                position: relative;
+                @include button_overlay();
+            }
+    
+            > a {
+                position: relative;
+                z-index: 1;
+                box-shadow: 0 10px 50px -30px rgba(0,0,0,0.5);
+                flex: 1 1 auto;
+                text-decoration: none;
+                padding-bottom: 25px;
+                transition: all .3s ease;
+                display: block;
+                @include card_border();
+    
+                h3.category-content--title {
+                    @include webfont(300);
+                    font-size: 22px;
+                    line-height: 1.28;
+                    color: $heading-color;
+                    margin: 0 0 25px;
+                    padding: 0;
+                    letter-spacing: .25px;
+    
+                    @include media-breakpoint-up(md) {
+                        font-size: 25px;
+                    }
+    
+                    @include media-breakpoint-up(lg) {
+                        font-size: 28px;
+                    }
+                }
+    
+                p {
+                    color: $dark-gray;
+                }
+        
+                &:hover {
+                    text-decoration: none;
+                    box-shadow: 0 10px 50px -20px rgba(0,0,0,0.7);
+                    @include card_border_hover();
+            
+                    h3.category-content--title {
+                        color: $dark-blue;
+                    }
+            
+                    p {
+                        color: $dark-gray;
+                    }
+                }
+            }
+    
+            
+            .category-content {
+                padding: 35px 45px;
+                text-align: center;
+        
+                > * {
+                    text-decoration: none;
+            
+                    &:hover {
+                        text-decoration: none;
+                
+                        h3.category-content--title {
+                            color: $dark-blue;
+                        }
+                
+                        p {
+                            color: $dark-gray;
+                        }
+                    }
+                }
+        
+                > p {
+                    color: $dark-gray;
+                }
+            }
+        }
+    }
+}
+
+.woocommerce {
+    
+    .woocommerce-result-count {
+        float: none;
+
+        @include media-breakpoint-up(sm) {
+            float: left;
+        }
+    }
+    .woocommerce-ordering {
+        float: none;
+
+        @include media-breakpoint-up(sm) {
+            float: right;
+        }
+
+    }
+
+    // Facets
+    #shop_facets_container {
+
+        .widget_facet_stack_widget {
+            @extend .col-12;
+            @extend .col-sm-6;
+            @extend .col-lg-3;
+
+            &:first-of-type {
+                @extend .offset-lg-3;
+            }
+            .facetwp-type-dropdown {
+                position: relative;
+
+                &:before {
+                    content: "\f0d7";
+                    font-family: $fontAwesome;
+                    font-weight: 900;
+                    position: absolute;
+                    right: 35px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                }
+                select {
+                    -webkit-appearance: none;
+                    width: 100%;
+                    padding: 10px 30px;
+                    border-radius: 50px;
+                }
+            }
+        }
+    }
+
+    // Pagination
+    .facetwp-pager {
+        margin: 50px auto;
+
+        .facetwp-page {
+            margin-right: 10px;
+
+            &:last-child {
+                margin-right: 0;
+            }
+            &.active {
+            }
+        }
+    }
+}

@@ -1,0 +1,57 @@
+.wfacp-row.wfacp_coupon_row > p { padding:0px !important}
+.wfacp-row.wfacp_coupon_row > p:first-child { margin-bottom:10px !important;}
+#wfacp-e-form .wfacp_main_form.woocommerce input[type=radio]+label:not(.sublium-front-option):not(.sublium-front-radio-label) { padding-left:0!important}
+
+body #wfacp-e-form input[type=text]:not([hidden]), .elementor-254245 .elementor-element.elementor-element-d142f22 #wfacp-e-form .wfacp_main_form.woocommerce input[type="email"]{ padding-top:25px !important; display:block !important;}
+
+
+@media (min-width: 768px) {
+body .wfacp_main_form.woocommerce .woocommerce-checkout #payment ul.payment_methods li .form-row.form-row-last {
+margin-left: 0 !important;
+}
+}
+
+body:has(.wgb-gift-cart-item) .itg-shortoces-products {
+    display: none !important;
+}
+
+.woocommerce-checkout .elementor-icon-list-icon svg {fill:#082636 !important;}
+.woocommerce-checkout .elementor-icon-list-text{color:#082636 !important;}
+.woocommerce-checkout a {color:#082636 !important; text-decoration:underline !important}
+.woocommerce-checkout .wgb-header-cnt:before {border-top: 3px solid #082636 !important;}
+.woocommerce-checkout  a.wgb-add-gift-btn {border-color:#082636 !important; text-decoration:none !important;}
+.woocommerce-checkout .wgb-row .wgb-product-item-cnt .wgb-add-gift-btn:hover {background-color:#2987c8 !important; border-color:#2987c8 !important; color:#fff!important;}
+.woocommerce-checkout #place_order {background-color:#2987c8 !important;}
+.woocommerce-checkout .elementor-254245 .elementor-element.elementor-element-d142f22 #wfacp-e-form .wfacp_main_form.woocommerce p.form-row:not(.woocommerce-invalid-email) .wfacp-form-control:not(.wfacp_coupon_code):focus {
+	border-color: #2987c8 !important;
+	box-shadow: 0 0 0 1px #2987c8 !important;
+}
+.woocommerce-checkout  .elementor-254245 .elementor-element.elementor-element-d142f22 #wfacp-e-form .wfacp_main_form .wfacp_collapsible svg {
+	color: #2987c8 !important;
+}
+
+body.woocommerce-checkout #wfacp-e-form .wfacp_main_form.woocommerce .woocommerce-checkout #payment ul.payment_methods li input[type=radio]:checked {
+border-color: #2987c8 !important;
+}
+
+body.woocommerce-checkout .elementor-254249 .elementor-element.elementor-element-cc47ed1 .elementor-button {background-color:#2987c8 !important; color:#fff!important;  text-decoration:none !important;}
+body.woocommerce-checkout .elementor-254249 .elementor-element.elementor-element-bd9867a.elementor-view-default .elementor-icon svg {
+	fill:#2987c8 !important;
+}
+body.woocommerce-checkout #wfacp-e-form button[type=submit]:not(.white):not(.black) {
+	background-color:#2987c8 !important;
+}
+body.woocommerce-checkout #wfacp-e-form .wfacp_main_form.woocommerce #wfacp_checkout_form input[type="radio"]:checked {
+  border-color: #2987c8 !important;
+}
+body.woocommerce-checkout  #wfacp-e-form .wfacp_shipping_table ul#shipping_method label {
+  margin-left: 25px;
+}
+
+.testimonial-card .dots { margin-top:20px;}
+.testimonial-card .dots button { width:12px !important; height:12px !important; padding:0 !important; margin:0px !important; border-radius:100%;}
+
+.testimonial-card .dots .dot { background:#6f7489 !important;}
+.testimonial-card .dots .dot.active { background:#1f2f7a !important;}
+
+#ppcp-hosted-fields {margin-left: auto;}

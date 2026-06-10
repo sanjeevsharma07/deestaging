@@ -1,0 +1,208 @@
+// Header Search Button found in header layout file
+
+// Desktop Search Form
+#top-nav {
+    padding-top: 0;
+
+    #searchform-desktop {
+        background: $alt-link-color;
+        background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.05)), $alt-link-color;
+
+        label {
+            display: block;
+            width: 100%;
+        }
+
+        .close-search {
+            display: none;
+            position: absolute;
+            top: 2px;
+            right: 2px;
+        }
+
+        .form-group {
+            width: 100%;
+            overflow: hidden;
+            padding: 20px 60px;
+
+            input#s {
+                width: 100%;
+                height: 69px;
+                border: none;
+                font-size: 40px;
+                text-indent: 15px;
+            }
+
+            .input-group-btn {
+                display: block;
+                position: absolute;
+                right: 60px;
+                top: 21px;
+                width: 80px;
+
+                .search-go {
+                    height: 69px;
+                    width: 80px;
+                    font-size: 26px;
+                    margin: 0;
+                }
+            }
+        }
+    }
+}
+
+/* Mobile Search Form */
+#searchform-mobile {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    z-index: 99;
+
+    .search-overlay {
+        content: '';
+        display: block;
+        position: absolute;
+        z-index: -1;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(#000, 0.7);
+    }
+
+    .close-search {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        padding: 10px;
+        color: #c0c0c0;;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+
+        &:after {
+            content: "\f00d";
+            font-size: 32px;
+            line-height: 32px;
+            font-family: $fontAwesome;
+            font-weight: 900;
+        }
+    }
+
+    .searchform {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 90%;
+        max-width: 990px;
+        transform: translate(-50%, -50%);
+    }
+
+    .form-group {
+        width: 100%;
+        margin-bottom: 0;
+
+        .input-group-btn {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            .search-go {
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                outline: none;
+                top: 0;
+                font-size: 22px;
+                color: $dark-purple;
+                line-height: 1;
+                margin: 0;
+                padding: 20px 0 20px 20px;
+            }
+        }
+
+        label {
+            display: block;
+            width: 100%;
+            margin-bottom: 0;
+        }
+
+        input#s {
+            background-color: #fff;
+            border: none;
+            border-radius: 0;
+            box-shadow: inset 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 0 10px 0 rgba(0, 0, 0, 0.1);
+            display: block;
+            width: 100%;
+            opacity: 1;
+            color: #262626;
+            font-size: 22px;
+            line-height: 1.22727;
+            margin: 0px auto;
+            padding: 20px 60px 20px 20px;
+        }
+
+        .input-group-btn {
+            //display: inline-block;
+        }
+    }
+}
+
+
+// Search Landing
+.results-container.no-results {
+    .form-group {
+        width: 100%;
+        margin: 0 auto;
+        position: relative;
+
+        @include media-breakpoint-up(lg) {
+            width: 65%;
+        }
+
+        .input-group-btn {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            .search-go {
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                outline: none;
+                top: 0;
+                font-size: 22px;
+                color: $dark-purple;
+                line-height: 1;
+                margin: 0;
+                padding: 20px 0 20px 20px;
+            }
+        }
+
+        label {
+            display: block;
+            width: 100%;
+            margin-bottom: 0;
+        }
+
+        input#s {
+            background-color: #fff;
+            border: 1px solid #ced4da;
+            border-radius: 0;
+            box-shadow: inset 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 0 10px 0 rgba(0, 0, 0, 0.1);
+            display: block;
+            width: 100%;
+            opacity: 1;
+            color: #262626;
+            font-size: 22px;
+            line-height: 1.22727;
+            margin: 0px auto;
+            padding: 20px 60px 20px 20px;
+        }
+
+        .input-group-btn {
+            //display: inline-block;
+        }
+    }
+}
